@@ -1,0 +1,44 @@
+/* Bauhaus Design System */
+:root {
+  --primary-red: #E1000F;
+  --primary-blue: #0033A0;
+  --primary-yellow: #FFD100;
+  --black: #000000;
+  --white: #FFFFFF;
+  --gray: #808080;
+  --light-gray: #F5F5F5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', 'Helvetica', sans-serif;
+  background: var(--white);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+/* Bauhaus Typography */
+h1, h2, h3 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Bauhaus Geometric Shapes */
+.geometric-accent {
+  position: relative;
+}
+
+.geometric-accent::before {
+  content: '';
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: var(--primary-red);
+  left: -12px;
+}

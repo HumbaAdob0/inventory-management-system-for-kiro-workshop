@@ -1,0 +1,124 @@
+.app-container {
+  min-height: 100vh;
+  background: var(--light-gray);
+}
+
+/* Bauhaus Buttons */
+.btn {
+  padding: 12px 24px;
+  border: 2px solid var(--black);
+  background: var(--white);
+  color: var(--black);
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+}
+
+.btn:hover {
+  background: var(--black);
+  color: var(--white);
+}
+
+.btn-primary {
+  background: var(--primary-red);
+  color: var(--white);
+  border-color: var(--primary-red);
+}
+
+.btn-primary:hover {
+  background: var(--black);
+  border-color: var(--black);
+}
+
+.btn-secondary {
+  background: var(--primary-blue);
+  color: var(--white);
+  border-color: var(--primary-blue);
+}
+
+.btn-secondary:hover {
+  background: var(--black);
+  border-color: var(--black);
+}
+
+.btn-warning {
+  background: var(--primary-yellow);
+  color: var(--black);
+  border-color: var(--primary-yellow);
+}
+
+/* Bauhaus Cards */
+.card {
+  background: var(--white);
+  border: 3px solid var(--black);
+  padding: 24px;
+  position: relative;
+}
+
+.card::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  right: -8px;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-yellow);
+  z-index: -1;
+}
+
+/* Bauhaus Forms */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid var(--black);
+  background: var(--white);
+  font-size: 14px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+}
+
+/* Bauhaus Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+.table th {
+  background: var(--black);
+  color: var(--white);
+  padding: 16px;
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  border: 2px solid var(--black);
+}
+
+.table td {
+  padding: 16px;
+  border: 2px solid var(--black);
+}
+
+.table tr:nth-child(even) {
+  background: var(--light-gray);
+}
